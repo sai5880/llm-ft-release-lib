@@ -1,0 +1,30 @@
+{
+  "basic_torch_training": {
+    "task": "Basic PyTorch training loop",
+    "code": "\nimport torch\nimport torch.nn as nn\nimport torch.optim as optim\nfrom torch.utils.data import DataLoader, Dataset\n\nclass MyDataset(Dataset):\n    def __init__(self, data, labels):\n        self.data = data\n        self.labels = labels\n\n    def __len__(self):\n        return len(self.labels)\n\n    def __getitem__(self, idx):\n        return self.data[idx], self.labels[idx]\n\nclass MyModel(nn.Module):\n    def __init__(self, input_dim, hidden_dim, num_classes):\n        super().__init__()\n        self.net = nn.Sequential(\n            nn.Linear(input_dim, hidden_dim),\n            nn.ReLU(),\n            nn.Linear(hidden_dim, num_classes),\n        )\n\n    def forward(self, x):\n        return self.net(x)\n\nmodel = MyModel(input_dim=784, hidden_dim=256, num_classes=10)\ncriterion = nn.CrossEntropyLoss()\noptimizer = optim.Adam(model.parameters(), lr=1e-3)\ndataloader = DataLoader(MyDataset(torch.randn(1000, 784), torch.randint(0, 10, (1000,))), batch_size=32)\n\nfor epoch in range(10):\n    for inputs, labels in dataloader:\n        optimizer.zero_grad()\n        outputs = model(inputs)\n        loss = criterion(outputs, labels)\n        loss.backward()\n        optimizer.step()\n    print(f\"Epoch {epoch} done\")\n",
+    "dependencies": [
+      "torch>=2.0.0"
+    ]
+  },
+  "huggingface_trainer": {
+    "task": "Train with HuggingFace Trainer",
+    "code": "\nimport torch\nfrom transformers import (\n    AutoTokenizer,\n    AutoModelForSequenceClassification,\n    Trainer,\n    TrainingArguments,\n    Dataset,\n)\nimport numpy as np\n\ntokenizer = AutoTokenizer.from_pretrained(\"bert-base-uncased\")\nmodel = AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\", num_labels=2)\n\ntrain_texts = [\"I loved this movie\", \"This was terrible\"]\ntrain_labels = [1, 0]\nencodings = tokenizer(train_texts, truncation=True, padding=True, return_tensors=\"pt\")\ndataset = Dataset.from_dict({\"input_ids\": encodings[\"input_ids\"], \"attention_mask\": encodings[\"attention_mask\"], \"labels\": torch.tensor(train_labels)})\n\nargs = TrainingArguments(\n    output_dir=\"./results\",\n    num_train_epochs=3,\n    per_device_train_batch_size=16,\n    save_strategy=\"epoch\",\n    logging_dir=\"./logs\",\n)\ntrainer = Trainer(model=model, args=args, train_dataset=dataset)\ntrainer.train()\n",
+    "dependencies": [
+      "torch>=2.0.0",
+      "transformers>=4.30.0",
+      "datasets>=2.14.0"
+    ]
+  },
+  "qlora_finetune": {
+    "task": "QLoRA fine-tuning of a language model",
+    "code": "\nimport torch\nfrom transformers import (\n    AutoTokenizer,\n    AutoModelForCausalLM,\n    BitsAndBytesConfig,\n    TrainingArguments,\n    Trainer,\n    DataCollatorForLanguageModeling,\n)\nfrom peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training\nfrom datasets import Dataset\n\nbnb_config = BitsAndBytesConfig(\n    load_in_4bit=True,\n    bnb_4bit_quant_type=\"nf4\",\n    bnb_4bit_compute_dtype=torch.float16,\n    bnb_4bit_use_double_quant=True,\n)\nmodel = AutoModelForCausalLM.from_pretrained(\n    \"microsoft/phi-2\",\n    quantization_config=bnb_config,\n    device_map=\"auto\",\n    trust_remote_code=True,\n)\ntokenizer = AutoTokenizer.from_pretrained(\"microsoft/phi-2\")\ntokenizer.pad_token = tokenizer.eos_token\n\nmodel = prepare_model_for_kbit_training(model)\nlora_config = LoraConfig(\n    r=16, lora_alpha=32,\n    target_modules=[\"q_proj\", \"v_proj\", \"k_proj\", \"o_proj\"],\n    lora_dropout=0.05,\n    bias=\"none\",\n    task_type=\"CAUSAL_LM\",\n)\nmodel = get_peft_model(model, lora_config)\n\ntexts = [\"Write a poem about AI\", \"Explain quantum computing\"]\ndataset = Dataset.from_dict({\"text\": texts})\n\ndef tokenize(batch):\n    return tokenizer(batch[\"text\"], truncation=True, padding=True, max_length=512)\n\ndataset = dataset.map(tokenize, batched=True)\ndata_collator = DataCollatorForLanguageModeling(tokenizer=tokenizer, mlm=False)\n\nargs = TrainingArguments(\n    output_dir=\"./qlora-out\",\n    num_train_epochs=1,\n    per_device_train_batch_size=2,\n    gradient_accumulation_steps=4,\n    warmup_steps=10,\n    logging_steps=10,\n    save_strategy=\"epoch\",\n    fp16=True,\n)\ntrainer = Trainer(model=model, args=args, train_dataset=dataset, data_collator=data_collator)\ntrainer.train()\nmodel.save_pretrained(\"./qlora-out/adapter\")\n",
+    "dependencies": [
+      "torch>=2.1.0",
+      "transformers>=4.36.0",
+      "accelerate>=0.25.0",
+      "peft>=0.7.0",
+      "bitsandbytes>=0.41.0",
+      "datasets>=2.16.0"
+    ]
+  }
+}

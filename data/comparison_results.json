@@ -1,0 +1,60 @@
+{
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter_path": "output/adapter-cpu-test",
+  "max_new_tokens": 150,
+  "temperature": 0.7,
+  "before": [
+    {
+      "prompt": "How to install PyTorch with CUDA support?",
+      "response": "To install PyTorch with CUDA support, follow these steps:\n\n1. **Install NVIDIA CUDA Toolkit**:\n   - Ensure you have the latest version of the NVIDIA CUDA toolkit installed on your system.\n   - You can download it from the official NVIDIA website.\n\n2. **Install cuDNN**:\n   - Download and install cuDNN (CUDNN is a library that provides optimized implementations for deep learning operations).\n   - Make sure to select the appropriate architecture compatible with your GPU model during installation.\n\n3. **Set Environment Variables**:\n   - Add the paths to the `CUDA` directory (`/usr/local/cuda`) and `NVIDIA_CUDNN_HOME` environment variables to your PATH.\n   ```bash\n   export PATH",
+      "time_sec": 32.2
+    },
+    {
+      "prompt": "Give me libraries for LLM training",
+      "response": "There are several open-source libraries available for large language model (LLM) training. Here is a list of some popular ones:\n\n1. **Hugging Face Transformers**: Hugging Face's Transformers library provides an easy-to-use API for building and fine-tuning neural networks, including those used in natural language processing tasks like LLMs.\n\n2. **TensorFlow Hub**: TensorFlow Hub allows you to reuse pre-trained models by creating a custom module. This can be useful for fine-tuning existing models or creating new ones from scratch.\n\n3. **PyTorch**: PyTorch is another popular deep learning framework that supports both CPU and GPU computation, making it suitable for training large-scale LLMs.\n\n4. **GPT-J**: G",
+      "time_sec": 32.4
+    },
+    {
+      "prompt": "What is the difference between LoRA and QLoRA?",
+      "response": "LoRA (Low-Rank Adaptation) and QLoRA (Quantized Low-Rank Adaptor) are both techniques used in deep learning for reducing the computational complexity of neural networks. However, they differ in how they achieve this reduction.\n\n**LoRA:**\n- **Purpose:** LoRA is designed to reduce the memory footprint of a model without significantly impacting its performance.\n- **How it works:** By introducing low-rank matrices into the network, LoRA allows for more efficient computation by approximating the original layers with simpler ones that can be stored and reused efficiently.\n- **Advantages:** It helps in reducing memory usage, which is particularly beneficial for mobile devices or models trained on limited resources like GPUs with small memory capacities.\n- **",
+      "time_sec": 32.3
+    },
+    {
+      "prompt": "Write a simple PyTorch training loop",
+      "response": "To write a simple PyTorch training loop, you'll need to define the architecture of your neural network, create and train a model, and then run through an epoch. Here's a basic example:\n\n```python\nimport torch\nimport torch.nn as nn\nimport torch.optim as optim\n\n# Define the model (a simple feedforward neural net)\nclass SimpleNet(nn.Module):\n    def __init__(self):\n        super(SimpleNet, self).__init__()\n        self.fc1 = nn.Linear(784, 64) # Input layer -> hidden layer\n        self.fc2 = nn.Linear(64, 10)  # Hidden layer -> output layer\n        \n    def forward(self, x):\n        x =",
+      "time_sec": 32.2
+    },
+    {
+      "prompt": "What CUDA version does TensorFlow 2.15.0 require?",
+      "response": "TensorFlow 2.15.0 requires at least CUDA 11.7 for GPU acceleration. This means that the NVIDIA driver must be updated to include support for CUDA 11.7 or higher, and the corresponding cuDNN library should also be installed.\n\nHere are some steps you can follow to check your current CUDA and cuDNN versions:\n\n1. Open a terminal window.\n2. Type `nvidia-smi` and press Enter. This will display information about your NVIDIA graphics card, including its CUDA version and other details.\n3. To check the cuDNN version, type `nvcc --version` in the terminal. The output will show the cuDNN version number.\n\nIf your system meets these requirements",
+      "time_sec": 32.1
+    }
+  ],
+  "after": [
+    {
+      "prompt": "How to install PyTorch with CUDA support?",
+      "response": "To install PyTorch with CUDA support, you can use the following commands:\n\n```bash\npip install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu113\n```\n\nor\n\n```bash\nconda install pytorch torchvision torchaudio cudatoolkit=11.3 -c pytorch",
+      "time_sec": 16.5
+    },
+    {
+      "prompt": "Give me libraries for LLM training",
+      "response": "You can use:\n\n- Hugging Face Transformers library\n  - https://github.com/huggingface/transformers\n- TensorFlow and PyTorch",
+      "time_sec": 7.1
+    },
+    {
+      "prompt": "What is the difference between LoRA and QLoRA?",
+      "response": "The main differences are:\n\n- **QLoRa** is a version of LORA that uses quantized weights. It's designed to be more memory-efficient than traditional LORA.\n- **LORA (Low-Rank Approximation)**, on the other hand, is based on low-rank approximations, which allows for faster inference but may require larger amounts of memory compared to QLoRA.\n\nBoth methods aim to reduce model size and improve training efficiency while maintaining or even improving performance. The choice between them depends on the specific requirements of the use case, such as available computational resources, desired accuracy trade-off, and the type of hardware used.",
+      "time_sec": 29.0
+    },
+    {
+      "prompt": "Write a simple PyTorch training loop",
+      "response": "import torch\nfrom torch.utils.data import DataLoader, Dataset\nfrom torchvision.transforms import transforms\n\nclass CustomDataset(Dataset):\n    def __init__(self, data, labels, transform=None):\n        self.data = data\n        self.labels = labels\n        self.transform = transform\n\n    def __len__(self):\n        return len(self.data)\n\n    def __getitem__(self, idx):\n        img = self.data[idx]\n        label = self.labels[idx]\n\n        if self.transform:\n            img = self.transform(img)\n\n        return img, label\n\n\n# Define the model\nmodel = ...\n\n# Define the loss function and optimizer\ncriterion = ...\noptimizer = ...\n\n# Initialize the dataset and dataloader\ndataset = CustomDataset(...)\n\ndataloader",
+      "time_sec": 33.5
+    },
+    {
+      "prompt": "What CUDA version does TensorFlow 2.15.0 require?",
+      "response": "**CUDA Version**: 11.7\n\n**TensorFlow Version**: 2.15.0",
+      "time_sec": 5.1
+    }
+  ]
+}

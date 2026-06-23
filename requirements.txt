@@ -1,0 +1,22 @@
+# Core
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Fine-tuning
+torch>=2.0.0
+transformers>=4.44.0
+accelerate>=0.33.0
+peft>=0.12.0
+datasets>=2.20.0
+
+# Optional: quantization (requires CUDA)
+# bitsandbytes>=0.43.0
+
+# Optional: RLHF/DPO
+# trl>=0.9.0
+
+# Optional: CPU inference via GGUF
+# llama-cpp-python>=0.3.0
+
+# Optional: Web UI
+# gradio>=5.0.0

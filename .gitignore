@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+venv/
+.venv/
+model/*.gguf
+model/*.bin
+output/*/adapter_model.safetensors
+output/*/optimizer.pt
+output/*/training_args.bin
+.DS_Store

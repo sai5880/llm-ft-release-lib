@@ -1,0 +1,734 @@
+{
+  "pytorch": {
+    "source": "https://pytorch.org/get-started/previous-versions",
+    "versions": {
+      "2.11.0": {
+        "pip_commands": [
+          "pip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0",
+          "pip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0",
+          "# ROCM 7.2 (Linux only)\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/rocm7.2\n# CUDA 12.6\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 7.2 (Linux only)\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/rocm7.2\n# CUDA 12.6\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "12.6"
+        ]
+      },
+      "2.10.0": {
+        "pip_commands": [
+          "pip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0",
+          "pip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0",
+          "# ROCM 7.1 (Linux only)\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/rocm7.1\n# CUDA 12.6\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 7.1 (Linux only)\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/rocm7.1\n# CUDA 12.6\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "12.6"
+        ]
+      },
+      "2.9.1": {
+        "pip_commands": [
+          "pip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1",
+          "pip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1",
+          "# ROCM 6.4 (Linux only)\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/rocm6.4\n# CUDA 12.6\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 6.4 (Linux only)\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/rocm6.4\n# CUDA 12.6\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "12.6"
+        ]
+      },
+      "2.9.0": {
+        "pip_commands": [
+          "pip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0",
+          "pip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0",
+          "# ROCM 6.4 (Linux only)\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/rocm6.4\n# CUDA 12.6\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 6.4 (Linux only)\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/rocm6.4\n# CUDA 12.6\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "12.6"
+        ]
+      },
+      "2.8.0": {
+        "pip_commands": [
+          "pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0",
+          "pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0",
+          "# ROCM 6.4 (Linux only)\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/rocm6.4\n# CUDA 12.6\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 12.9\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu129\n# CPU only\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 6.4 (Linux only)\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/rocm6.4\n# CUDA 12.6\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 12.9\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu129\n# CPU only\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "12.6"
+        ]
+      },
+      "2.7.1": {
+        "pip_commands": [
+          "pip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1",
+          "pip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1",
+          "# ROCM 6.3 (Linux only)\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/rocm6.3\n# CUDA 11.8\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.6\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu128\n# CPU only\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 6.3 (Linux only)\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/rocm6.3\n# CUDA 11.8\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.6\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu128\n# CPU only\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.7.0": {
+        "pip_commands": [
+          "pip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0",
+          "pip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0",
+          "# ROCM 6.3 (Linux only)\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/rocm6.3\n# CUDA 11.8\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.6\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu128\n# CPU only\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 6.3 (Linux only)\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/rocm6.3\n# CUDA 11.8\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.6\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu128\n# CPU only\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.6.0": {
+        "pip_commands": [
+          "pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0",
+          "pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0",
+          "# ROCM 6.1 (Linux only)\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/rocm6.1\n# ROCM 6.2.4 (Linux only)\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/rocm6.2.4\n# CUDA 11.8\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.4\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124\n# CUDA 12.6\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu126\n# CPU only\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 6.1 (Linux only)\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/rocm6.1\n# ROCM 6.2.4 (Linux only)\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/rocm6.2.4\n# CUDA 11.8\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.4\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124\n# CUDA 12.6\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu126\n# CPU only\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.5.1": {
+        "pip_commands": [
+          "pip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1",
+          "pip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1",
+          "# ROCM 6.1 (Linux only)\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/rocm6.1\n# ROCM 6.2 (Linux only)\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/rocm6.2\n# CUDA 11.8\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 6.1 (Linux only)\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/rocm6.1\n# ROCM 6.2 (Linux only)\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/rocm6.2\n# CUDA 11.8\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.5.0": {
+        "pip_commands": [
+          "pip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0",
+          "pip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0",
+          "# ROCM 6.1 (Linux only)\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/rocm6.1\n# ROCM 6.2 (Linux only)\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/rocm6.2\n# CUDA 11.8\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 6.1 (Linux only)\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/rocm6.1\n# ROCM 6.2 (Linux only)\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/rocm6.2\n# CUDA 11.8\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.4.1": {
+        "pip_commands": [
+          "pip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1",
+          "pip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1",
+          "# ROCM 6.1 (Linux only)\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/rocm6.1\n# CUDA 11.8\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 6.1 (Linux only)\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/rocm6.1\n# CUDA 11.8\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.4.0": {
+        "pip_commands": [
+          "pip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0",
+          "pip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0",
+          "# ROCM 6.1 (Linux only)\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/rocm6.1\n# CUDA 11.8\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 6.1 (Linux only)\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/rocm6.1\n# CUDA 11.8\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.3.1": {
+        "pip_commands": [
+          "pip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1",
+          "pip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1",
+          "# ROCM 6.0 (Linux only)\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/rocm6.0\n# CUDA 11.8\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 6.0 (Linux only)\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/rocm6.0\n# CUDA 11.8\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.3.0": {
+        "pip_commands": [
+          "pip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0",
+          "pip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0",
+          "# ROCM 6.0 (Linux only)\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/rocm6.0\n# CUDA 11.8\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 6.0 (Linux only)\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/rocm6.0\n# CUDA 11.8\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.2.2": {
+        "pip_commands": [
+          "pip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2",
+          "pip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2",
+          "# ROCM 5.7 (Linux only)\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/rocm5.7\n# CUDA 11.8\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 5.7 (Linux only)\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/rocm5.7\n# CUDA 11.8\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.2.1": {
+        "pip_commands": [
+          "pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1",
+          "pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1",
+          "# ROCM 5.7 (Linux only)\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/rocm5.7\n# CUDA 11.8\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 5.7 (Linux only)\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/rocm5.7\n# CUDA 11.8\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.2.0": {
+        "pip_commands": [
+          "pip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0",
+          "pip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0",
+          "# ROCM 5.6 (Linux only)\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 5.6 (Linux only)\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.1.2": {
+        "pip_commands": [
+          "pip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2",
+          "pip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2",
+          "# ROCM 5.6 (Linux only)\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 5.6 (Linux only)\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.1.1": {
+        "pip_commands": [
+          "pip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1",
+          "pip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1",
+          "# ROCM 5.6 (Linux only)\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 5.6 (Linux only)\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.1.0": {
+        "pip_commands": [
+          "pip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0",
+          "pip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0",
+          "# ROCM 5.6 (Linux only)\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 5.6 (Linux only)\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.0.1": {
+        "pip_commands": [
+          "pip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2",
+          "pip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2",
+          "# ROCM 5.4.2 (Linux only)\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 --index-url https://download.pytorch.org/whl/rocm5.4.2\n# CUDA 11.7\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2\n# CUDA 11.8\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 --index-url https://download.pytorch.org/whl/cu118\n# CPU only\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 5.4.2 (Linux only)\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 --index-url https://download.pytorch.org/whl/rocm5.4.2\n# CUDA 11.7\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2\n# CUDA 11.8\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 --index-url https://download.pytorch.org/whl/cu118\n# CPU only\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "2.0.0": {
+        "pip_commands": [
+          "pip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1",
+          "pip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1",
+          "# ROCM 5.4.2 (Linux only)\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1 --index-url https://download.pytorch.org/whl/rocm5.4.2\n# CUDA 11.7\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1\n# CUDA 11.8\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1 --index-url https://download.pytorch.org/whl/cu118\n# CPU only\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1 --index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 5.4.2 (Linux only)\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1 --index-url https://download.pytorch.org/whl/rocm5.4.2\n# CUDA 11.7\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1\n# CUDA 11.8\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1 --index-url https://download.pytorch.org/whl/cu118\n# CPU only\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1 --index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.8"
+        ]
+      },
+      "1.13.1": {
+        "pip_commands": [
+          "pip install torch==1.13.1 torchvision==0.14.1 torchaudio==0.13.1",
+          "pip install torch==1.13.1 torchvision==0.14.1 torchaudio==0.13.1",
+          "# ROCM 5.2 (Linux only)\npip install torch==1.13.1+rocm5.2 torchvision==0.14.1+rocm5.2 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/rocm5.2\n# CUDA 11.6\npip install torch==1.13.1+cu116 torchvision==0.14.1+cu116 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.7\npip install torch==1.13.1+cu117 torchvision==0.14.1+cu117 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cu117\n# CPU only\npip install torch==1.13.1+cpu torchvision==0.14.1+cpu torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 5.2 (Linux only)\npip install torch==1.13.1+rocm5.2 torchvision==0.14.1+rocm5.2 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/rocm5.2\n# CUDA 11.6\npip install torch==1.13.1+cu116 torchvision==0.14.1+cu116 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.7\npip install torch==1.13.1+cu117 torchvision==0.14.1+cu117 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cu117\n# CPU only\npip install torch==1.13.1+cpu torchvision==0.14.1+cpu torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.6"
+        ]
+      },
+      "1.13.0": {
+        "pip_commands": [
+          "pip install torch==1.13.0 torchvision==0.14.0 torchaudio==0.13.0",
+          "pip install torch==1.13.0 torchvision==0.14.0 torchaudio==0.13.0",
+          "# ROCM 5.2 (Linux only)\npip install torch==1.13.0+rocm5.2 torchvision==0.14.0+rocm5.2 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/rocm5.2\n# CUDA 11.6\npip install torch==1.13.0+cu116 torchvision==0.14.0+cu116 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.7\npip install torch==1.13.0+cu117 torchvision==0.14.0+cu117 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cu117\n# CPU only\npip install torch==1.13.0+cpu torchvision==0.14.0+cpu torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 5.2 (Linux only)\npip install torch==1.13.0+rocm5.2 torchvision==0.14.0+rocm5.2 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/rocm5.2\n# CUDA 11.6\npip install torch==1.13.0+cu116 torchvision==0.14.0+cu116 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.7\npip install torch==1.13.0+cu117 torchvision==0.14.0+cu117 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cu117\n# CPU only\npip install torch==1.13.0+cpu torchvision==0.14.0+cpu torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.6"
+        ]
+      },
+      "1.12.1": {
+        "pip_commands": [
+          "pip install torch==1.12.1 torchvision==0.13.1 torchaudio==0.12.1",
+          "pip install torch==1.12.1 torchvision==0.13.1 torchaudio==0.12.1",
+          "# ROCM 5.1.1 (Linux only)\npip install torch==1.12.1+rocm5.1.1 torchvision==0.13.1+rocm5.1.1 torchaudio==0.12.1 --extra-index-url  https://download.pytorch.org/whl/rocm5.1.1\n# CUDA 11.6\npip install torch==1.12.1+cu116 torchvision==0.13.1+cu116 torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.3\npip install torch==1.12.1+cu113 torchvision==0.13.1+cu113 torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cu113\n# CUDA 10.2\npip install torch==1.12.1+cu102 torchvision==0.13.1+cu102 torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cu102\n# CPU only\npip install torch==1.12.1+cpu torchvision==0.13.1+cpu torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 5.1.1 (Linux only)\npip install torch==1.12.1+rocm5.1.1 torchvision==0.13.1+rocm5.1.1 torchaudio==0.12.1 --extra-index-url  https://download.pytorch.org/whl/rocm5.1.1\n# CUDA 11.6\npip install torch==1.12.1+cu116 torchvision==0.13.1+cu116 torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.3\npip install torch==1.12.1+cu113 torchvision==0.13.1+cu113 torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cu113\n# CUDA 10.2\npip install torch==1.12.1+cu102 torchvision==0.13.1+cu102 torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cu102\n# CPU only\npip install torch==1.12.1+cpu torchvision==0.13.1+cpu torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.6"
+        ]
+      },
+      "1.12.0": {
+        "pip_commands": [
+          "pip install torch==1.12.0 torchvision==0.13.0 torchaudio==0.12.0",
+          "pip install torch==1.12.0 torchvision==0.13.0 torchaudio==0.12.0",
+          "# ROCM 5.1.1 (Linux only)\npip install torch==1.12.0+rocm5.1.1 torchvision==0.13.0+rocm5.1.1 torchaudio==0.12.0 --extra-index-url  https://download.pytorch.org/whl/rocm5.1.1\n# CUDA 11.6\npip install torch==1.12.0+cu116 torchvision==0.13.0+cu116 torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.3\npip install torch==1.12.0+cu113 torchvision==0.13.0+cu113 torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cu113\n# CUDA 10.2\npip install torch==1.12.0+cu102 torchvision==0.13.0+cu102 torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cu102\n# CPU only\npip install torch==1.12.0+cpu torchvision==0.13.0+cpu torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 5.1.1 (Linux only)\npip install torch==1.12.0+rocm5.1.1 torchvision==0.13.0+rocm5.1.1 torchaudio==0.12.0 --extra-index-url  https://download.pytorch.org/whl/rocm5.1.1\n# CUDA 11.6\npip install torch==1.12.0+cu116 torchvision==0.13.0+cu116 torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.3\npip install torch==1.12.0+cu113 torchvision==0.13.0+cu113 torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cu113\n# CUDA 10.2\npip install torch==1.12.0+cu102 torchvision==0.13.0+cu102 torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cu102\n# CPU only\npip install torch==1.12.0+cpu torchvision==0.13.0+cpu torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.6"
+        ]
+      },
+      "1.11.0": {
+        "pip_commands": [
+          "pip install torch==1.11.0 torchvision==0.12.0 torchaudio==0.11.0",
+          "pip install torch==1.11.0 torchvision==0.12.0 torchaudio==0.11.0",
+          "# ROCM 4.5.2 (Linux only)\npip install torch==1.11.0+rocm4.5.2 torchvision==0.12.0+rocm4.5.2 torchaudio==0.11.0 --extra-index-url  https://download.pytorch.org/whl/rocm4.5.2\n\n# CUDA 11.3\npip install torch==1.11.0+cu113 torchvision==0.12.0+cu113 torchaudio==0.11.0 --extra-index-url https://download.pytorch.org/whl/cu113\n\n# CUDA 10.2\npip install torch==1.11.0+cu102 torchvision==0.12.0+cu102 torchaudio==0.11.0 --extra-index-url https://download.pytorch.org/whl/cu102\n\n# CPU only\npip install torch==1.11.0+cpu torchvision==0.12.0+cpu torchaudio==0.11.0 --extra-index-url https://download.pytorch.org/whl/cpu",
+          "# ROCM 4.5.2 (Linux only)\npip install torch==1.11.0+rocm4.5.2 torchvision==0.12.0+rocm4.5.2 torchaudio==0.11.0 --extra-index-url  https://download.pytorch.org/whl/rocm4.5.2\n\n# CUDA 11.3\npip install torch==1.11.0+cu113 torchvision==0.12.0+cu113 torchaudio==0.11.0 --extra-index-url https://download.pytorch.org/whl/cu113\n\n# CUDA 10.2\npip install torch==1.11.0+cu102 torchvision==0.12.0+cu102 torchaudio==0.11.0 --extra-index-url https://download.pytorch.org/whl/cu102\n\n# CPU only\npip install torch==1.11.0+cpu torchvision==0.12.0+cpu torchaudio==0.11.0 --extra-index-url https://download.pytorch.org/whl/cpu"
+        ],
+        "cuda_support": [
+          "11.3"
+        ]
+      },
+      "1.10.1": {
+        "pip_commands": [
+          "pip install torch==1.10.1 torchvision==0.11.2 torchaudio==0.10.1",
+          "pip install torch==1.10.1 torchvision==0.11.2 torchaudio==0.10.1",
+          "# ROCM 4.2 (Linux only)\npip install torch==1.10.1+rocm4.2 torchvision==0.11.2+rocm4.2 torchaudio==0.10.1 -f https://download.pytorch.org/whl/rocm4.2/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.10.1+rocm4.1 torchvision==0.11.2+rocm4.1 torchaudio==0.10.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.10.1+rocm4.0.1 torchvision==0.10.2+rocm4.0.1 torchaudio==0.10.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.10.1+cu111 torchvision==0.11.2+cu111 torchaudio==0.10.1 -f https://download.pytorch.org/whl/cu111/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.10.1+cu102 torchvision==0.11.2+cu102 torchaudio==0.10.1 -f https://download.pytorch.org/whl/cu102/torch_stable.html\n\n# CPU only\npip install torch==1.10.1+cpu torchvision==0.11.2+cpu torchaudio==0.10.1 -f https://download.pytorch.org/whl/cpu/torch_stable.html",
+          "# ROCM 4.2 (Linux only)\npip install torch==1.10.1+rocm4.2 torchvision==0.11.2+rocm4.2 torchaudio==0.10.1 -f https://download.pytorch.org/whl/rocm4.2/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.10.1+rocm4.1 torchvision==0.11.2+rocm4.1 torchaudio==0.10.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.10.1+rocm4.0.1 torchvision==0.10.2+rocm4.0.1 torchaudio==0.10.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.10.1+cu111 torchvision==0.11.2+cu111 torchaudio==0.10.1 -f https://download.pytorch.org/whl/cu111/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.10.1+cu102 torchvision==0.11.2+cu102 torchaudio==0.10.1 -f https://download.pytorch.org/whl/cu102/torch_stable.html\n\n# CPU only\npip install torch==1.10.1+cpu torchvision==0.11.2+cpu torchaudio==0.10.1 -f https://download.pytorch.org/whl/cpu/torch_stable.html"
+        ],
+        "cuda_support": [
+          "11.1"
+        ]
+      },
+      "1.10.0": {
+        "pip_commands": [
+          "pip install torch==1.10.0 torchvision==0.11.0 torchaudio==0.10.0",
+          "pip install torch==1.10.0 torchvision==0.11.0 torchaudio==0.10.0",
+          "# ROCM 4.2 (Linux only)\npip install torch==1.10.0+rocm4.2 torchvision==0.11.0+rocm4.2 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.10.0+rocm4.1 torchvision==0.11.0+rocm4.1 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.10.0+rocm4.0.1 torchvision==0.10.1+rocm4.0.1 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.10.0+cu111 torchvision==0.11.0+cu111 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.10.0+cu102 torchvision==0.11.0+cu102 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.10.0+cpu torchvision==0.11.0+cpu torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html",
+          "# ROCM 4.2 (Linux only)\npip install torch==1.10.0+rocm4.2 torchvision==0.11.0+rocm4.2 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.10.0+rocm4.1 torchvision==0.11.0+rocm4.1 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.10.0+rocm4.0.1 torchvision==0.10.1+rocm4.0.1 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.10.0+cu111 torchvision==0.11.0+cu111 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.10.0+cu102 torchvision==0.11.0+cu102 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.10.0+cpu torchvision==0.11.0+cpu torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html"
+        ],
+        "cuda_support": [
+          "11.1"
+        ]
+      },
+      "1.9.1": {
+        "pip_commands": [
+          "pip install torch==1.9.1 torchvision==0.10.1 torchaudio==0.9.1",
+          "pip install torch==1.9.1 torchvision==0.10.1 torchaudio==0.9.1",
+          "# ROCM 4.2 (Linux only)\npip install torch==1.9.1+rocm4.2 torchvision==0.10.1+rocm4.2 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.9.1+rocm4.1 torchvision==0.10.1+rocm4.1 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.9.1+rocm4.0.1 torchvision==0.10.1+rocm4.0.1 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.9.1+cu111 torchvision==0.10.1+cu111 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.9.1+cu102 torchvision==0.10.1+cu102 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.9.1+cpu torchvision==0.10.1+cpu torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html",
+          "# ROCM 4.2 (Linux only)\npip install torch==1.9.1+rocm4.2 torchvision==0.10.1+rocm4.2 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.9.1+rocm4.1 torchvision==0.10.1+rocm4.1 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.9.1+rocm4.0.1 torchvision==0.10.1+rocm4.0.1 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.9.1+cu111 torchvision==0.10.1+cu111 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.9.1+cu102 torchvision==0.10.1+cu102 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.9.1+cpu torchvision==0.10.1+cpu torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html"
+        ],
+        "cuda_support": [
+          "11.1"
+        ]
+      },
+      "1.9.0": {
+        "pip_commands": [
+          "pip install torch==1.9.0 torchvision==0.10.0 torchaudio==0.9.0",
+          "pip install torch==1.9.0 torchvision==0.10.0 torchaudio==0.9.0",
+          "# ROCM 4.2 (Linux only)\npip install torch==1.9.0+rocm4.2 torchvision==0.10.0+rocm4.2 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.9.0+rocm4.1 torchvision==0.10.0+rocm4.1 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.9.0+rocm4.0.1 torchvision==0.10.0+rocm4.0.1 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.9.0+cu111 torchvision==0.10.0+cu111 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.9.0+cu102 torchvision==0.10.0+cu102 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.9.0+cpu torchvision==0.10.0+cpu torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html",
+          "# ROCM 4.2 (Linux only)\npip install torch==1.9.0+rocm4.2 torchvision==0.10.0+rocm4.2 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.9.0+rocm4.1 torchvision==0.10.0+rocm4.1 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.9.0+rocm4.0.1 torchvision==0.10.0+rocm4.0.1 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.9.0+cu111 torchvision==0.10.0+cu111 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.9.0+cu102 torchvision==0.10.0+cu102 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.9.0+cpu torchvision==0.10.0+cpu torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html"
+        ],
+        "cuda_support": [
+          "11.1"
+        ]
+      },
+      "1.8.1": {
+        "pip_commands": [
+          "pip install torch==1.8.1 torchvision==0.9.1 torchaudio==0.8.1",
+          "pip install torch==1.8.1 torchvision==0.9.1 torchaudio==0.8.1",
+          "# ROCM 4.0.1 (Linux only)\npip install torch==1.8.1+rocm4.0.1 torchvision==0.9.1+rocm4.0.1 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 3.10 (Linux only)\npip install torch==1.8.1+rocm3.10 torchvision==0.9.1+rocm3.10 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.8.1+cu111 torchvision==0.9.1+cu111 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.8.1+cu102 torchvision==0.9.1+cu102 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.1\npip install torch==1.8.1+cu101 torchvision==0.9.1+cu101 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.8.1+cpu torchvision==0.9.1+cpu torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html",
+          "# ROCM 4.0.1 (Linux only)\npip install torch==1.8.1+rocm4.0.1 torchvision==0.9.1+rocm4.0.1 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 3.10 (Linux only)\npip install torch==1.8.1+rocm3.10 torchvision==0.9.1+rocm3.10 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.8.1+cu111 torchvision==0.9.1+cu111 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.8.1+cu102 torchvision==0.9.1+cu102 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.1\npip install torch==1.8.1+cu101 torchvision==0.9.1+cu101 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.8.1+cpu torchvision==0.9.1+cpu torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html"
+        ],
+        "cuda_support": [
+          "11.1"
+        ]
+      },
+      "1.8.0": {
+        "pip_commands": [
+          "pip install torch==1.8.0 torchvision==0.9.0 torchaudio==0.8.0",
+          "pip install torch==1.8.0 torchvision==0.9.0 torchaudio==0.8.0",
+          "# RocM 4.0.1 (Linux only)\npip install torch -f https://download.pytorch.org/whl/rocm4.0.1/torch_stable.html\npip install ninja\npip install 'git+https://github.com/pytorch/vision.git@v0.9.0'\n\n# CUDA 11.1\npip install torch==1.8.0+cu111 torchvision==0.9.0+cu111 torchaudio==0.8.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.8.0 torchvision==0.9.0 torchaudio==0.8.0\n\n# CPU only\npip install torch==1.8.0+cpu torchvision==0.9.0+cpu torchaudio==0.8.0 -f https://download.pytorch.org/whl/torch_stable.html",
+          "# RocM 4.0.1 (Linux only)\npip install torch -f https://download.pytorch.org/whl/rocm4.0.1/torch_stable.html\npip install ninja\npip install 'git+https://github.com/pytorch/vision.git@v0.9.0'\n\n# CUDA 11.1\npip install torch==1.8.0+cu111 torchvision==0.9.0+cu111 torchaudio==0.8.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.8.0 torchvision==0.9.0 torchaudio==0.8.0\n\n# CPU only\npip install torch==1.8.0+cpu torchvision==0.9.0+cpu torchaudio==0.8.0 -f https://download.pytorch.org/whl/torch_stable.html"
+        ],
+        "cuda_support": [
+          "11.1"
+        ]
+      },
+      "1.7.1": {
+        "pip_commands": [
+          "pip install torch==1.7.1 torchvision==0.8.2 torchaudio==0.7.2",
+          "pip install torch==1.7.1 torchvision==0.8.2 torchaudio==0.7.2",
+          "# CUDA 11.0\npip install torch==1.7.1+cu110 torchvision==0.8.2+cu110 torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.7.1 torchvision==0.8.2 torchaudio==0.7.2\n\n# CUDA 10.1\npip install torch==1.7.1+cu101 torchvision==0.8.2+cu101 torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.7.1+cu92 torchvision==0.8.2+cu92 torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.7.1+cpu torchvision==0.8.2+cpu torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html",
+          "# CUDA 11.0\npip install torch==1.7.1+cu110 torchvision==0.8.2+cu110 torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.7.1 torchvision==0.8.2 torchaudio==0.7.2\n\n# CUDA 10.1\npip install torch==1.7.1+cu101 torchvision==0.8.2+cu101 torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.7.1+cu92 torchvision==0.8.2+cu92 torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.7.1+cpu torchvision==0.8.2+cpu torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html"
+        ],
+        "cuda_support": [
+          "11.0"
+        ]
+      },
+      "1.7.0": {
+        "pip_commands": [
+          "pip install torch==1.7.0 torchvision==0.8.0 torchaudio==0.7.0",
+          "pip install torch==1.7.0 torchvision==0.8.0 torchaudio==0.7.0",
+          "# CUDA 11.0\npip install torch==1.7.0+cu110 torchvision==0.8.0+cu110 torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.7.0 torchvision==0.8.0 torchaudio==0.7.0\n\n# CUDA 10.1\npip install torch==1.7.0+cu101 torchvision==0.8.0+cu101 torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.7.0+cu92 torchvision==0.8.0+cu92 torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.7.0+cpu torchvision==0.8.0+cpu torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html",
+          "# CUDA 11.0\npip install torch==1.7.0+cu110 torchvision==0.8.0+cu110 torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.7.0 torchvision==0.8.0 torchaudio==0.7.0\n\n# CUDA 10.1\npip install torch==1.7.0+cu101 torchvision==0.8.0+cu101 torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.7.0+cu92 torchvision==0.8.0+cu92 torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.7.0+cpu torchvision==0.8.0+cpu torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html"
+        ],
+        "cuda_support": [
+          "11.0"
+        ]
+      },
+      "1.6.0": {
+        "pip_commands": [
+          "pip install torch==1.6.0 torchvision==0.7.0",
+          "pip install torch==1.6.0 torchvision==0.7.0",
+          "# CUDA 10.2\npip install torch==1.6.0 torchvision==0.7.0\n\n# CUDA 10.1\npip install torch==1.6.0+cu101 torchvision==0.7.0+cu101 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.6.0+cu92 torchvision==0.7.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.6.0+cpu torchvision==0.7.0+cpu -f https://download.pytorch.org/whl/torch_stable.html",
+          "# CUDA 10.2\npip install torch==1.6.0 torchvision==0.7.0\n\n# CUDA 10.1\npip install torch==1.6.0+cu101 torchvision==0.7.0+cu101 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.6.0+cu92 torchvision==0.7.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.6.0+cpu torchvision==0.7.0+cpu -f https://download.pytorch.org/whl/torch_stable.html"
+        ],
+        "cuda_support": [
+          "10.1"
+        ]
+      },
+      "1.5.1": {
+        "pip_commands": [
+          "pip install torch==1.5.1 torchvision==0.6.1",
+          "pip install torch==1.5.1 torchvision==0.6.1",
+          "# CUDA 10.2\npip install torch==1.5.1 torchvision==0.6.1\n\n# CUDA 10.1\npip install torch==1.5.1+cu101 torchvision==0.6.1+cu101 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.5.1+cu92 torchvision==0.6.1+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.5.1+cpu torchvision==0.6.1+cpu -f https://download.pytorch.org/whl/torch_stable.html",
+          "# CUDA 10.2\npip install torch==1.5.1 torchvision==0.6.1\n\n# CUDA 10.1\npip install torch==1.5.1+cu101 torchvision==0.6.1+cu101 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.5.1+cu92 torchvision==0.6.1+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.5.1+cpu torchvision==0.6.1+cpu -f https://download.pytorch.org/whl/torch_stable.html"
+        ],
+        "cuda_support": [
+          "10.1"
+        ]
+      },
+      "1.5.0": {
+        "pip_commands": [
+          "pip install torch==1.5.0 torchvision==0.6.0",
+          "pip install torch==1.5.0 torchvision==0.6.0",
+          "# CUDA 10.2\npip install torch==1.5.0 torchvision==0.6.0\n\n# CUDA 10.1\npip install torch==1.5.0+cu101 torchvision==0.6.0+cu101 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.5.0+cu92 torchvision==0.6.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.5.0+cpu torchvision==0.6.0+cpu -f https://download.pytorch.org/whl/torch_stable.html",
+          "# CUDA 10.2\npip install torch==1.5.0 torchvision==0.6.0\n\n# CUDA 10.1\npip install torch==1.5.0+cu101 torchvision==0.6.0+cu101 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.5.0+cu92 torchvision==0.6.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.5.0+cpu torchvision==0.6.0+cpu -f https://download.pytorch.org/whl/torch_stable.html"
+        ],
+        "cuda_support": [
+          "10.1"
+        ]
+      },
+      "1.4.0": {
+        "pip_commands": [
+          "pip install torch==1.4.0 torchvision==0.5.0",
+          "pip install torch==1.4.0 torchvision==0.5.0",
+          "# CUDA 10.1\npip install torch==1.4.0 torchvision==0.5.0\n\n# CUDA 9.2\npip install torch==1.4.0+cu92 torchvision==0.5.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.4.0+cpu torchvision==0.5.0+cpu -f https://download.pytorch.org/whl/torch_stable.html",
+          "# CUDA 10.1\npip install torch==1.4.0 torchvision==0.5.0\n\n# CUDA 9.2\npip install torch==1.4.0+cu92 torchvision==0.5.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.4.0+cpu torchvision==0.5.0+cpu -f https://download.pytorch.org/whl/torch_stable.html"
+        ],
+        "cuda_support": [
+          "9.2"
+        ]
+      },
+      "1.2.0": {
+        "pip_commands": [
+          "pip install torch==1.2.0 torchvision==0.4.0",
+          "pip install torch==1.2.0 torchvision==0.4.0",
+          "# CUDA 10.0\npip install torch==1.2.0 torchvision==0.4.0\n\n# CUDA 9.2\npip install torch==1.2.0+cu92 torchvision==0.4.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.2.0+cpu torchvision==0.4.0+cpu -f https://download.pytorch.org/whl/torch_stable.html",
+          "# CUDA 10.0\npip install torch==1.2.0 torchvision==0.4.0\n\n# CUDA 9.2\npip install torch==1.2.0+cu92 torchvision==0.4.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.2.0+cpu torchvision==0.4.0+cpu -f https://download.pytorch.org/whl/torch_stable.html"
+        ],
+        "cuda_support": [
+          "9.2"
+        ]
+      },
+      "1.1.0": {
+        "pip_commands": [
+          "pip install torch==1.1.0 torchvision==0.3.0",
+          "pip install torch==1.1.0 torchvision==0.3.0"
+        ],
+        "cuda_support": []
+      },
+      "1.0.1": {
+        "pip_commands": [
+          "pip install torch==1.0.1 torchvision==0.2.2",
+          "pip install torch==1.0.1 torchvision==0.2.2"
+        ],
+        "cuda_support": []
+      },
+      "1.0.0": {
+        "pip_commands": [
+          "pip install torch==1.0.0 torchvision==0.2.1",
+          "pip install torch==1.0.0 torchvision==0.2.1"
+        ],
+        "cuda_support": []
+      }
+    },
+    "pip_commands": [
+      "pip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0",
+      "pip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0",
+      "# ROCM 7.2 (Linux only)\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/rocm7.2\n# CUDA 12.6\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 7.2 (Linux only)\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/rocm7.2\n# CUDA 12.6\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0",
+      "pip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0",
+      "# ROCM 7.1 (Linux only)\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/rocm7.1\n# CUDA 12.6\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 7.1 (Linux only)\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/rocm7.1\n# CUDA 12.6\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1",
+      "pip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1",
+      "# ROCM 6.4 (Linux only)\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/rocm6.4\n# CUDA 12.6\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 6.4 (Linux only)\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/rocm6.4\n# CUDA 12.6\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0",
+      "pip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0",
+      "# ROCM 6.4 (Linux only)\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/rocm6.4\n# CUDA 12.6\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 6.4 (Linux only)\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/rocm6.4\n# CUDA 12.6\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 13.0\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cu130\n# CPU only\npip install torch==2.9.0 torchvision==0.24.0 torchaudio==2.9.0 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0",
+      "pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0",
+      "# ROCM 6.4 (Linux only)\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/rocm6.4\n# CUDA 12.6\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 12.9\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu129\n# CPU only\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 6.4 (Linux only)\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/rocm6.4\n# CUDA 12.6\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128\n# CUDA 12.9\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu129\n# CPU only\npip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1",
+      "pip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1",
+      "# ROCM 6.3 (Linux only)\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/rocm6.3\n# CUDA 11.8\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.6\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu128\n# CPU only\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 6.3 (Linux only)\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/rocm6.3\n# CUDA 11.8\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.6\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu128\n# CPU only\npip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0",
+      "pip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0",
+      "# ROCM 6.3 (Linux only)\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/rocm6.3\n# CUDA 11.8\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.6\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu128\n# CPU only\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 6.3 (Linux only)\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/rocm6.3\n# CUDA 11.8\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.6\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu126\n# CUDA 12.8\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu128\n# CPU only\npip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0",
+      "pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0",
+      "# ROCM 6.1 (Linux only)\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/rocm6.1\n# ROCM 6.2.4 (Linux only)\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/rocm6.2.4\n# CUDA 11.8\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.4\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124\n# CUDA 12.6\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu126\n# CPU only\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 6.1 (Linux only)\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/rocm6.1\n# ROCM 6.2.4 (Linux only)\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/rocm6.2.4\n# CUDA 11.8\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.4\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124\n# CUDA 12.6\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu126\n# CPU only\npip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1",
+      "pip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1",
+      "# ROCM 6.1 (Linux only)\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/rocm6.1\n# ROCM 6.2 (Linux only)\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/rocm6.2\n# CUDA 11.8\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 6.1 (Linux only)\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/rocm6.1\n# ROCM 6.2 (Linux only)\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/rocm6.2\n# CUDA 11.8\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0",
+      "pip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0",
+      "# ROCM 6.1 (Linux only)\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/rocm6.1\n# ROCM 6.2 (Linux only)\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/rocm6.2\n# CUDA 11.8\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 6.1 (Linux only)\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/rocm6.1\n# ROCM 6.2 (Linux only)\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/rocm6.2\n# CUDA 11.8\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1",
+      "pip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1",
+      "# ROCM 6.1 (Linux only)\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/rocm6.1\n# CUDA 11.8\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 6.1 (Linux only)\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/rocm6.1\n# CUDA 11.8\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0",
+      "pip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0",
+      "# ROCM 6.1 (Linux only)\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/rocm6.1\n# CUDA 11.8\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 6.1 (Linux only)\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/rocm6.1\n# CUDA 11.8\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cu121\n# CUDA 12.4\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cu124\n# CPU only\npip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1",
+      "pip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1",
+      "# ROCM 6.0 (Linux only)\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/rocm6.0\n# CUDA 11.8\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 6.0 (Linux only)\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/rocm6.0\n# CUDA 11.8\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0",
+      "pip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0",
+      "# ROCM 6.0 (Linux only)\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/rocm6.0\n# CUDA 11.8\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 6.0 (Linux only)\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/rocm6.0\n# CUDA 11.8\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2",
+      "pip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2",
+      "# ROCM 5.7 (Linux only)\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/rocm5.7\n# CUDA 11.8\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 5.7 (Linux only)\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/rocm5.7\n# CUDA 11.8\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1",
+      "pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1",
+      "# ROCM 5.7 (Linux only)\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/rocm5.7\n# CUDA 11.8\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 5.7 (Linux only)\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/rocm5.7\n# CUDA 11.8\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0",
+      "pip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0",
+      "# ROCM 5.6 (Linux only)\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 5.6 (Linux only)\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2",
+      "pip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2",
+      "# ROCM 5.6 (Linux only)\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 5.6 (Linux only)\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1",
+      "pip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1",
+      "# ROCM 5.6 (Linux only)\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 5.6 (Linux only)\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0",
+      "pip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0",
+      "# ROCM 5.6 (Linux only)\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 5.6 (Linux only)\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/rocm5.6\n# CUDA 11.8\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/cu118\n# CUDA 12.1\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/cu121\n# CPU only\npip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2",
+      "pip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2",
+      "# ROCM 5.4.2 (Linux only)\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 --index-url https://download.pytorch.org/whl/rocm5.4.2\n# CUDA 11.7\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2\n# CUDA 11.8\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 --index-url https://download.pytorch.org/whl/cu118\n# CPU only\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 5.4.2 (Linux only)\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 --index-url https://download.pytorch.org/whl/rocm5.4.2\n# CUDA 11.7\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2\n# CUDA 11.8\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 --index-url https://download.pytorch.org/whl/cu118\n# CPU only\npip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1",
+      "pip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1",
+      "# ROCM 5.4.2 (Linux only)\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1 --index-url https://download.pytorch.org/whl/rocm5.4.2\n# CUDA 11.7\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1\n# CUDA 11.8\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1 --index-url https://download.pytorch.org/whl/cu118\n# CPU only\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1 --index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 5.4.2 (Linux only)\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1 --index-url https://download.pytorch.org/whl/rocm5.4.2\n# CUDA 11.7\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1\n# CUDA 11.8\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1 --index-url https://download.pytorch.org/whl/cu118\n# CPU only\npip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1 --index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==1.13.1 torchvision==0.14.1 torchaudio==0.13.1",
+      "pip install torch==1.13.1 torchvision==0.14.1 torchaudio==0.13.1",
+      "# ROCM 5.2 (Linux only)\npip install torch==1.13.1+rocm5.2 torchvision==0.14.1+rocm5.2 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/rocm5.2\n# CUDA 11.6\npip install torch==1.13.1+cu116 torchvision==0.14.1+cu116 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.7\npip install torch==1.13.1+cu117 torchvision==0.14.1+cu117 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cu117\n# CPU only\npip install torch==1.13.1+cpu torchvision==0.14.1+cpu torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 5.2 (Linux only)\npip install torch==1.13.1+rocm5.2 torchvision==0.14.1+rocm5.2 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/rocm5.2\n# CUDA 11.6\npip install torch==1.13.1+cu116 torchvision==0.14.1+cu116 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.7\npip install torch==1.13.1+cu117 torchvision==0.14.1+cu117 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cu117\n# CPU only\npip install torch==1.13.1+cpu torchvision==0.14.1+cpu torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==1.13.0 torchvision==0.14.0 torchaudio==0.13.0",
+      "pip install torch==1.13.0 torchvision==0.14.0 torchaudio==0.13.0",
+      "# ROCM 5.2 (Linux only)\npip install torch==1.13.0+rocm5.2 torchvision==0.14.0+rocm5.2 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/rocm5.2\n# CUDA 11.6\npip install torch==1.13.0+cu116 torchvision==0.14.0+cu116 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.7\npip install torch==1.13.0+cu117 torchvision==0.14.0+cu117 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cu117\n# CPU only\npip install torch==1.13.0+cpu torchvision==0.14.0+cpu torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 5.2 (Linux only)\npip install torch==1.13.0+rocm5.2 torchvision==0.14.0+rocm5.2 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/rocm5.2\n# CUDA 11.6\npip install torch==1.13.0+cu116 torchvision==0.14.0+cu116 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.7\npip install torch==1.13.0+cu117 torchvision==0.14.0+cu117 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cu117\n# CPU only\npip install torch==1.13.0+cpu torchvision==0.14.0+cpu torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==1.12.1 torchvision==0.13.1 torchaudio==0.12.1",
+      "pip install torch==1.12.1 torchvision==0.13.1 torchaudio==0.12.1",
+      "# ROCM 5.1.1 (Linux only)\npip install torch==1.12.1+rocm5.1.1 torchvision==0.13.1+rocm5.1.1 torchaudio==0.12.1 --extra-index-url  https://download.pytorch.org/whl/rocm5.1.1\n# CUDA 11.6\npip install torch==1.12.1+cu116 torchvision==0.13.1+cu116 torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.3\npip install torch==1.12.1+cu113 torchvision==0.13.1+cu113 torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cu113\n# CUDA 10.2\npip install torch==1.12.1+cu102 torchvision==0.13.1+cu102 torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cu102\n# CPU only\npip install torch==1.12.1+cpu torchvision==0.13.1+cpu torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 5.1.1 (Linux only)\npip install torch==1.12.1+rocm5.1.1 torchvision==0.13.1+rocm5.1.1 torchaudio==0.12.1 --extra-index-url  https://download.pytorch.org/whl/rocm5.1.1\n# CUDA 11.6\npip install torch==1.12.1+cu116 torchvision==0.13.1+cu116 torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.3\npip install torch==1.12.1+cu113 torchvision==0.13.1+cu113 torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cu113\n# CUDA 10.2\npip install torch==1.12.1+cu102 torchvision==0.13.1+cu102 torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cu102\n# CPU only\npip install torch==1.12.1+cpu torchvision==0.13.1+cpu torchaudio==0.12.1 --extra-index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==1.12.0 torchvision==0.13.0 torchaudio==0.12.0",
+      "pip install torch==1.12.0 torchvision==0.13.0 torchaudio==0.12.0",
+      "# ROCM 5.1.1 (Linux only)\npip install torch==1.12.0+rocm5.1.1 torchvision==0.13.0+rocm5.1.1 torchaudio==0.12.0 --extra-index-url  https://download.pytorch.org/whl/rocm5.1.1\n# CUDA 11.6\npip install torch==1.12.0+cu116 torchvision==0.13.0+cu116 torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.3\npip install torch==1.12.0+cu113 torchvision==0.13.0+cu113 torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cu113\n# CUDA 10.2\npip install torch==1.12.0+cu102 torchvision==0.13.0+cu102 torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cu102\n# CPU only\npip install torch==1.12.0+cpu torchvision==0.13.0+cpu torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 5.1.1 (Linux only)\npip install torch==1.12.0+rocm5.1.1 torchvision==0.13.0+rocm5.1.1 torchaudio==0.12.0 --extra-index-url  https://download.pytorch.org/whl/rocm5.1.1\n# CUDA 11.6\npip install torch==1.12.0+cu116 torchvision==0.13.0+cu116 torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cu116\n# CUDA 11.3\npip install torch==1.12.0+cu113 torchvision==0.13.0+cu113 torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cu113\n# CUDA 10.2\npip install torch==1.12.0+cu102 torchvision==0.13.0+cu102 torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cu102\n# CPU only\npip install torch==1.12.0+cpu torchvision==0.13.0+cpu torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==1.11.0 torchvision==0.12.0 torchaudio==0.11.0",
+      "pip install torch==1.11.0 torchvision==0.12.0 torchaudio==0.11.0",
+      "# ROCM 4.5.2 (Linux only)\npip install torch==1.11.0+rocm4.5.2 torchvision==0.12.0+rocm4.5.2 torchaudio==0.11.0 --extra-index-url  https://download.pytorch.org/whl/rocm4.5.2\n\n# CUDA 11.3\npip install torch==1.11.0+cu113 torchvision==0.12.0+cu113 torchaudio==0.11.0 --extra-index-url https://download.pytorch.org/whl/cu113\n\n# CUDA 10.2\npip install torch==1.11.0+cu102 torchvision==0.12.0+cu102 torchaudio==0.11.0 --extra-index-url https://download.pytorch.org/whl/cu102\n\n# CPU only\npip install torch==1.11.0+cpu torchvision==0.12.0+cpu torchaudio==0.11.0 --extra-index-url https://download.pytorch.org/whl/cpu",
+      "# ROCM 4.5.2 (Linux only)\npip install torch==1.11.0+rocm4.5.2 torchvision==0.12.0+rocm4.5.2 torchaudio==0.11.0 --extra-index-url  https://download.pytorch.org/whl/rocm4.5.2\n\n# CUDA 11.3\npip install torch==1.11.0+cu113 torchvision==0.12.0+cu113 torchaudio==0.11.0 --extra-index-url https://download.pytorch.org/whl/cu113\n\n# CUDA 10.2\npip install torch==1.11.0+cu102 torchvision==0.12.0+cu102 torchaudio==0.11.0 --extra-index-url https://download.pytorch.org/whl/cu102\n\n# CPU only\npip install torch==1.11.0+cpu torchvision==0.12.0+cpu torchaudio==0.11.0 --extra-index-url https://download.pytorch.org/whl/cpu",
+      "pip install torch==1.10.1 torchvision==0.11.2 torchaudio==0.10.1",
+      "pip install torch==1.10.1 torchvision==0.11.2 torchaudio==0.10.1",
+      "# ROCM 4.2 (Linux only)\npip install torch==1.10.1+rocm4.2 torchvision==0.11.2+rocm4.2 torchaudio==0.10.1 -f https://download.pytorch.org/whl/rocm4.2/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.10.1+rocm4.1 torchvision==0.11.2+rocm4.1 torchaudio==0.10.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.10.1+rocm4.0.1 torchvision==0.10.2+rocm4.0.1 torchaudio==0.10.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.10.1+cu111 torchvision==0.11.2+cu111 torchaudio==0.10.1 -f https://download.pytorch.org/whl/cu111/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.10.1+cu102 torchvision==0.11.2+cu102 torchaudio==0.10.1 -f https://download.pytorch.org/whl/cu102/torch_stable.html\n\n# CPU only\npip install torch==1.10.1+cpu torchvision==0.11.2+cpu torchaudio==0.10.1 -f https://download.pytorch.org/whl/cpu/torch_stable.html",
+      "# ROCM 4.2 (Linux only)\npip install torch==1.10.1+rocm4.2 torchvision==0.11.2+rocm4.2 torchaudio==0.10.1 -f https://download.pytorch.org/whl/rocm4.2/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.10.1+rocm4.1 torchvision==0.11.2+rocm4.1 torchaudio==0.10.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.10.1+rocm4.0.1 torchvision==0.10.2+rocm4.0.1 torchaudio==0.10.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.10.1+cu111 torchvision==0.11.2+cu111 torchaudio==0.10.1 -f https://download.pytorch.org/whl/cu111/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.10.1+cu102 torchvision==0.11.2+cu102 torchaudio==0.10.1 -f https://download.pytorch.org/whl/cu102/torch_stable.html\n\n# CPU only\npip install torch==1.10.1+cpu torchvision==0.11.2+cpu torchaudio==0.10.1 -f https://download.pytorch.org/whl/cpu/torch_stable.html",
+      "pip install torch==1.10.0 torchvision==0.11.0 torchaudio==0.10.0",
+      "pip install torch==1.10.0 torchvision==0.11.0 torchaudio==0.10.0",
+      "# ROCM 4.2 (Linux only)\npip install torch==1.10.0+rocm4.2 torchvision==0.11.0+rocm4.2 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.10.0+rocm4.1 torchvision==0.11.0+rocm4.1 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.10.0+rocm4.0.1 torchvision==0.10.1+rocm4.0.1 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.10.0+cu111 torchvision==0.11.0+cu111 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.10.0+cu102 torchvision==0.11.0+cu102 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.10.0+cpu torchvision==0.11.0+cpu torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html",
+      "# ROCM 4.2 (Linux only)\npip install torch==1.10.0+rocm4.2 torchvision==0.11.0+rocm4.2 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.10.0+rocm4.1 torchvision==0.11.0+rocm4.1 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.10.0+rocm4.0.1 torchvision==0.10.1+rocm4.0.1 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.10.0+cu111 torchvision==0.11.0+cu111 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.10.0+cu102 torchvision==0.11.0+cu102 torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.10.0+cpu torchvision==0.11.0+cpu torchaudio==0.10.0 -f https://download.pytorch.org/whl/torch_stable.html",
+      "pip install torch==1.9.1 torchvision==0.10.1 torchaudio==0.9.1",
+      "pip install torch==1.9.1 torchvision==0.10.1 torchaudio==0.9.1",
+      "# ROCM 4.2 (Linux only)\npip install torch==1.9.1+rocm4.2 torchvision==0.10.1+rocm4.2 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.9.1+rocm4.1 torchvision==0.10.1+rocm4.1 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.9.1+rocm4.0.1 torchvision==0.10.1+rocm4.0.1 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.9.1+cu111 torchvision==0.10.1+cu111 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.9.1+cu102 torchvision==0.10.1+cu102 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.9.1+cpu torchvision==0.10.1+cpu torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html",
+      "# ROCM 4.2 (Linux only)\npip install torch==1.9.1+rocm4.2 torchvision==0.10.1+rocm4.2 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.9.1+rocm4.1 torchvision==0.10.1+rocm4.1 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.9.1+rocm4.0.1 torchvision==0.10.1+rocm4.0.1 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.9.1+cu111 torchvision==0.10.1+cu111 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.9.1+cu102 torchvision==0.10.1+cu102 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.9.1+cpu torchvision==0.10.1+cpu torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html",
+      "pip install torch==1.9.0 torchvision==0.10.0 torchaudio==0.9.0",
+      "pip install torch==1.9.0 torchvision==0.10.0 torchaudio==0.9.0",
+      "# ROCM 4.2 (Linux only)\npip install torch==1.9.0+rocm4.2 torchvision==0.10.0+rocm4.2 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.9.0+rocm4.1 torchvision==0.10.0+rocm4.1 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.9.0+rocm4.0.1 torchvision==0.10.0+rocm4.0.1 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.9.0+cu111 torchvision==0.10.0+cu111 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.9.0+cu102 torchvision==0.10.0+cu102 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.9.0+cpu torchvision==0.10.0+cpu torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html",
+      "# ROCM 4.2 (Linux only)\npip install torch==1.9.0+rocm4.2 torchvision==0.10.0+rocm4.2 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.1 (Linux only)\npip install torch==1.9.0+rocm4.1 torchvision==0.10.0+rocm4.1 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 4.0.1 (Linux only)\npip install torch==1.9.0+rocm4.0.1 torchvision==0.10.0+rocm4.0.1 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.9.0+cu111 torchvision==0.10.0+cu111 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.9.0+cu102 torchvision==0.10.0+cu102 torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.9.0+cpu torchvision==0.10.0+cpu torchaudio==0.9.0 -f https://download.pytorch.org/whl/torch_stable.html",
+      "pip install torch==1.8.1 torchvision==0.9.1 torchaudio==0.8.1",
+      "pip install torch==1.8.1 torchvision==0.9.1 torchaudio==0.8.1",
+      "# ROCM 4.0.1 (Linux only)\npip install torch==1.8.1+rocm4.0.1 torchvision==0.9.1+rocm4.0.1 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 3.10 (Linux only)\npip install torch==1.8.1+rocm3.10 torchvision==0.9.1+rocm3.10 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.8.1+cu111 torchvision==0.9.1+cu111 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.8.1+cu102 torchvision==0.9.1+cu102 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.1\npip install torch==1.8.1+cu101 torchvision==0.9.1+cu101 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.8.1+cpu torchvision==0.9.1+cpu torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html",
+      "# ROCM 4.0.1 (Linux only)\npip install torch==1.8.1+rocm4.0.1 torchvision==0.9.1+rocm4.0.1 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# ROCM 3.10 (Linux only)\npip install torch==1.8.1+rocm3.10 torchvision==0.9.1+rocm3.10 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 11.1\npip install torch==1.8.1+cu111 torchvision==0.9.1+cu111 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.8.1+cu102 torchvision==0.9.1+cu102 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.1\npip install torch==1.8.1+cu101 torchvision==0.9.1+cu101 torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.8.1+cpu torchvision==0.9.1+cpu torchaudio==0.8.1 -f https://download.pytorch.org/whl/torch_stable.html",
+      "pip install torch==1.8.0 torchvision==0.9.0 torchaudio==0.8.0",
+      "pip install torch==1.8.0 torchvision==0.9.0 torchaudio==0.8.0",
+      "# RocM 4.0.1 (Linux only)\npip install torch -f https://download.pytorch.org/whl/rocm4.0.1/torch_stable.html\npip install ninja\npip install 'git+https://github.com/pytorch/vision.git@v0.9.0'\n\n# CUDA 11.1\npip install torch==1.8.0+cu111 torchvision==0.9.0+cu111 torchaudio==0.8.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.8.0 torchvision==0.9.0 torchaudio==0.8.0\n\n# CPU only\npip install torch==1.8.0+cpu torchvision==0.9.0+cpu torchaudio==0.8.0 -f https://download.pytorch.org/whl/torch_stable.html",
+      "# RocM 4.0.1 (Linux only)\npip install torch -f https://download.pytorch.org/whl/rocm4.0.1/torch_stable.html\npip install ninja\npip install 'git+https://github.com/pytorch/vision.git@v0.9.0'\n\n# CUDA 11.1\npip install torch==1.8.0+cu111 torchvision==0.9.0+cu111 torchaudio==0.8.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.8.0 torchvision==0.9.0 torchaudio==0.8.0\n\n# CPU only\npip install torch==1.8.0+cpu torchvision==0.9.0+cpu torchaudio==0.8.0 -f https://download.pytorch.org/whl/torch_stable.html",
+      "pip install torch==1.7.1 torchvision==0.8.2 torchaudio==0.7.2",
+      "pip install torch==1.7.1 torchvision==0.8.2 torchaudio==0.7.2",
+      "# CUDA 11.0\npip install torch==1.7.1+cu110 torchvision==0.8.2+cu110 torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.7.1 torchvision==0.8.2 torchaudio==0.7.2\n\n# CUDA 10.1\npip install torch==1.7.1+cu101 torchvision==0.8.2+cu101 torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.7.1+cu92 torchvision==0.8.2+cu92 torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.7.1+cpu torchvision==0.8.2+cpu torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html",
+      "# CUDA 11.0\npip install torch==1.7.1+cu110 torchvision==0.8.2+cu110 torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.7.1 torchvision==0.8.2 torchaudio==0.7.2\n\n# CUDA 10.1\npip install torch==1.7.1+cu101 torchvision==0.8.2+cu101 torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.7.1+cu92 torchvision==0.8.2+cu92 torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.7.1+cpu torchvision==0.8.2+cpu torchaudio==0.7.2 -f https://download.pytorch.org/whl/torch_stable.html",
+      "pip install torch==1.7.0 torchvision==0.8.0 torchaudio==0.7.0",
+      "pip install torch==1.7.0 torchvision==0.8.0 torchaudio==0.7.0",
+      "# CUDA 11.0\npip install torch==1.7.0+cu110 torchvision==0.8.0+cu110 torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.7.0 torchvision==0.8.0 torchaudio==0.7.0\n\n# CUDA 10.1\npip install torch==1.7.0+cu101 torchvision==0.8.0+cu101 torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.7.0+cu92 torchvision==0.8.0+cu92 torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.7.0+cpu torchvision==0.8.0+cpu torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html",
+      "# CUDA 11.0\npip install torch==1.7.0+cu110 torchvision==0.8.0+cu110 torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 10.2\npip install torch==1.7.0 torchvision==0.8.0 torchaudio==0.7.0\n\n# CUDA 10.1\npip install torch==1.7.0+cu101 torchvision==0.8.0+cu101 torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.7.0+cu92 torchvision==0.8.0+cu92 torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.7.0+cpu torchvision==0.8.0+cpu torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html",
+      "pip install torch==1.6.0 torchvision==0.7.0",
+      "pip install torch==1.6.0 torchvision==0.7.0",
+      "# CUDA 10.2\npip install torch==1.6.0 torchvision==0.7.0\n\n# CUDA 10.1\npip install torch==1.6.0+cu101 torchvision==0.7.0+cu101 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.6.0+cu92 torchvision==0.7.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.6.0+cpu torchvision==0.7.0+cpu -f https://download.pytorch.org/whl/torch_stable.html",
+      "# CUDA 10.2\npip install torch==1.6.0 torchvision==0.7.0\n\n# CUDA 10.1\npip install torch==1.6.0+cu101 torchvision==0.7.0+cu101 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.6.0+cu92 torchvision==0.7.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.6.0+cpu torchvision==0.7.0+cpu -f https://download.pytorch.org/whl/torch_stable.html",
+      "pip install torch==1.5.1 torchvision==0.6.1",
+      "pip install torch==1.5.1 torchvision==0.6.1",
+      "# CUDA 10.2\npip install torch==1.5.1 torchvision==0.6.1\n\n# CUDA 10.1\npip install torch==1.5.1+cu101 torchvision==0.6.1+cu101 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.5.1+cu92 torchvision==0.6.1+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.5.1+cpu torchvision==0.6.1+cpu -f https://download.pytorch.org/whl/torch_stable.html",
+      "# CUDA 10.2\npip install torch==1.5.1 torchvision==0.6.1\n\n# CUDA 10.1\npip install torch==1.5.1+cu101 torchvision==0.6.1+cu101 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.5.1+cu92 torchvision==0.6.1+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.5.1+cpu torchvision==0.6.1+cpu -f https://download.pytorch.org/whl/torch_stable.html",
+      "pip install torch==1.5.0 torchvision==0.6.0",
+      "pip install torch==1.5.0 torchvision==0.6.0",
+      "# CUDA 10.2\npip install torch==1.5.0 torchvision==0.6.0\n\n# CUDA 10.1\npip install torch==1.5.0+cu101 torchvision==0.6.0+cu101 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.5.0+cu92 torchvision==0.6.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.5.0+cpu torchvision==0.6.0+cpu -f https://download.pytorch.org/whl/torch_stable.html",
+      "# CUDA 10.2\npip install torch==1.5.0 torchvision==0.6.0\n\n# CUDA 10.1\npip install torch==1.5.0+cu101 torchvision==0.6.0+cu101 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CUDA 9.2\npip install torch==1.5.0+cu92 torchvision==0.6.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.5.0+cpu torchvision==0.6.0+cpu -f https://download.pytorch.org/whl/torch_stable.html",
+      "pip install torch==1.4.0 torchvision==0.5.0",
+      "pip install torch==1.4.0 torchvision==0.5.0",
+      "# CUDA 10.1\npip install torch==1.4.0 torchvision==0.5.0\n\n# CUDA 9.2\npip install torch==1.4.0+cu92 torchvision==0.5.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.4.0+cpu torchvision==0.5.0+cpu -f https://download.pytorch.org/whl/torch_stable.html",
+      "# CUDA 10.1\npip install torch==1.4.0 torchvision==0.5.0\n\n# CUDA 9.2\npip install torch==1.4.0+cu92 torchvision==0.5.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.4.0+cpu torchvision==0.5.0+cpu -f https://download.pytorch.org/whl/torch_stable.html",
+      "pip install torch==1.2.0 torchvision==0.4.0",
+      "pip install torch==1.2.0 torchvision==0.4.0",
+      "# CUDA 10.0\npip install torch==1.2.0 torchvision==0.4.0\n\n# CUDA 9.2\npip install torch==1.2.0+cu92 torchvision==0.4.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.2.0+cpu torchvision==0.4.0+cpu -f https://download.pytorch.org/whl/torch_stable.html",
+      "# CUDA 10.0\npip install torch==1.2.0 torchvision==0.4.0\n\n# CUDA 9.2\npip install torch==1.2.0+cu92 torchvision==0.4.0+cu92 -f https://download.pytorch.org/whl/torch_stable.html\n\n# CPU only\npip install torch==1.2.0+cpu torchvision==0.4.0+cpu -f https://download.pytorch.org/whl/torch_stable.html",
+      "pip install torch==1.1.0 torchvision==0.3.0",
+      "pip install torch==1.1.0 torchvision==0.3.0",
+      "pip install torch==1.0.1 torchvision==0.2.2",
+      "pip install torch==1.0.1 torchvision==0.2.2",
+      "pip install torch==1.0.0 torchvision==0.2.1",
+      "pip install torch==1.0.0 torchvision==0.2.1",
+      "pip install [downloaded file]",
+      "pip install downloaded_file"
+    ]
+  },
+  "tensorflow": {
+    "source": "PyPI + curated compatibility matrix",
+    "versions": [
+      "2.21.0",
+      "2.20.0",
+      "2.19.1",
+      "2.19.0",
+      "2.18.1",
+      "2.18.0",
+      "2.17.1",
+      "2.17.0",
+      "2.16.2",
+      "2.16.1"
+    ],
+    "compatibility": {
+      "2.16.0": {
+        "cuda": "12.3",
+        "cudnn": "8.9",
+        "python": "3.9-3.12"
+      },
+      "2.15.0": {
+        "cuda": "12.2",
+        "cudnn": "8.9",
+        "python": "3.9-3.12"
+      },
+      "2.14.0": {
+        "cuda": "11.8",
+        "cudnn": "8.7",
+        "python": "3.9-3.11"
+      },
+      "2.13.0": {
+        "cuda": "11.8",
+        "cudnn": "8.6",
+        "python": "3.8-3.11"
+      },
+      "2.12.0": {
+        "cuda": "11.8",
+        "cudnn": "8.6",
+        "python": "3.8-3.11"
+      }
+    },
+    "code_examples": []
+  },
+  "huggingface": {
+    "source": "GitHub API + raw docs",
+    "releases": [
+      {
+        "version": "5.12.1",
+        "notes": "# Patch release v5.12.1\r\nUpdated the lower bound for PEFT and a fix for auto tokenizer to properly resolve the mistral tokenizer (when `mistral-common` is installed). This is similar to v.5.10.3 minus the fixes that were already included in the main release - vLLM will first target 5.10.3 :hugs: \r\n\r"
+      },
+      {
+        "version": "5.10.3",
+        "notes": "# Patch release v5.10.4\r\nUpdate: Note that on pypi `5.10.3` doesn't exist and this this saved under `5.10.4` (so essentially a minor version skipped). Sorry about that, that's on me. Just wanted to clarify to make this less confusing!\r\n\r\nA few fixes needed for vLLM to sync with transformers :hugs: \r"
+      },
+      {
+        "version": "5.12.0",
+        "notes": "# Release v5.12.0\r\n\r\n\r\n## New Model additions\r\n\r\n### MiniMax-M3-VL\r\n\r\n<img width=\"886\" height=\"583\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ae9dd96f-6877-4531-a06b-a756686f24e5\" />\r\n\r\nMiniMax-M3-VL is the vision-language member of the MiniMax-M3 family that pairs a CLIP-style vis"
+      },
+      {
+        "version": "5.11.0",
+        "notes": "# Release v5.11.0\r\n\r\n\r\n## New Model additions\r\n\r\n### DiffusionGemma\r\n\r\n<img width=\"1240\" height=\"700\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5081e449-6374-4076-bd96-d295c8334ca4\" />\r\n\r\nDiffusionGemma is engineered to reduce the sequential bottlenecks of standard causal language "
+      },
+      {
+        "version": "5.10.2",
+        "notes": "# Patch release v5.10.2\r\nThere was a big bug in the model conversion of models related to clip, this affected models like sam3 and others. Please make sure to update :pray: \r\n\r\n* Fix conversion for clip models by @zucchini-nlp (#46406)\r\n\r\n\r\n**Full Changelog**: https://github.com/huggingface/transfor"
+      }
+    ],
+    "pip_commands": [
+      "pip install \"transformers[torch]\"",
+      "uv pip install \"transformers[torch]\""
+    ],
+    "code_examples": [
+      {
+        "name": "trainer",
+        "source": "https://raw.githubusercontent.com/huggingface/transformers/main/examples/pytorch/text-classification/run_glue.py",
+        "code": "#!/usr/bin/env python\n# Copyright 2020 The HuggingFace Inc. team. All rights reserved.\n#\n# Licensed under the Apache License, Version 2.0 (the \"License\");\n# you may not use this file except in compliance with the License.\n# You may obtain a copy of the License at\n#\n#     http://www.apache.org/licenses/LICENSE-2.0\n#\n# Unless required by applicable law or agreed to in writing, software\n# distributed under the License is distributed on an \"AS IS\" BASIS,\n# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n# See the License for the specific language governing permissions and\n# limitations under the License.\n\n# /// script\n# dependencies = [\n#     \"transformers @ git+https://github.com/huggingface/transformers.git\",\n#     \"accelerate >= 0.12.0\",\n#     \"datasets >= 1.8.0\",\n#     \"sentencepiece != 0.1.92\",\n#     \"scipy\",\n#     \"scikit-learn\",\n#     \"protobuf\",\n#     \"torch >= 1.3\",\n#     \"evaluate\",\n# ]\n# ///\n\n\"\"\"Finetuning the library models for sequence classification on GLUE.\"\"\"\n# You can also adapt this script on your own text classification task. Pointers for this are left as comments.\n\nimport logging\nimport os\nimport random\nimport sys\nfrom collections import Counter\nfrom dataclasses import dataclass, field\n\nimport datasets\nimport evaluate\nimport numpy as np\nfrom datasets import load_dataset\n\nimport transformers\nfrom transformers import (\n    AutoConfig,\n    AutoModelForSequenceClassification,\n    AutoTokenizer,\n    DataCollatorWithPadding,\n    EvalPrediction,\n    HfArgumentParser,\n    PreTrainedConfig,\n    Trainer,\n    TrainingArguments,\n    default_data_collator,\n    set_seed,\n)\nfrom transformers.utils import check_min_version\nfrom transformers.utils.versions import require_version\n\n\n# Will error if the minimal version of Transformers is not installed. Remove at your own risks.\ncheck_min_version(\"4.57.0.dev0\")\n\nrequire_version(\"datasets>=1.8.0\", \"To fix: pip install -r examples/pytorch/text-classification/requirements.txt\")\n\ntask_to_keys = {\n    \"cola\": (\"sentence\", None),\n    \"mnli\": (\"premise\", \"hypothesis\"),\n    \"mrpc\": (\"sentence1\", \"sentence2\"),\n    \"qnli\": (\"question\", \"sentence\"),\n    \"qqp\": (\"question1\", \"question2\"),\n    \"rte\": (\"sentence1\", \"sentence2\"),\n    \"sst2\": (\"sentence\", None),\n    \"stsb\": (\"sentence1\", \"sentence2\"),\n    \"wnli\": (\"sentence1\", \"sentence2\"),\n}\n\nlogger = logging.getLogger(__name__)\n\n\n@dataclass\nclass DataTrainingArguments:\n    \"\"\"\n    Arguments pertaining to what data we are going to input our model for training and eval.\n\n    Using `HfArgumentParser` we can turn this class\n    into argparse arguments to be able to specify them on\n    the command line.\n    \"\"\"\n\n    task_name: str | None = field(\n        default=None,\n        metadata={\"help\": \"The name of the task to train on: \" + \", \".join(task_to_keys.keys())},\n    )\n    dataset_name: str | None = field(\n        default=None, metadata={\"help\": \"The name of the dataset to use (via the datasets library).\"}\n    )\n    dataset_config_name: str | None = field(\n        default=None, metadata={\"help\": \"The configuration name of the dataset to use (via the datasets library).\"}\n    )\n    max_seq_length: int = field(\n        default=128,\n        metadata={\n            \"help\": (\n                \"The maximum total input sequence length after tokenization. Sequences longer \"\n                \"than this will be truncated, sequences shorter will be padded.\"\n            )\n        },\n    )\n    overwrite_cache: bool = field(\n        default=False, meta"
+      },
+      {
+        "name": "causal_lm",
+        "source": "https://raw.githubusercontent.com/huggingface/transformers/main/examples/pytorch/language-modeling/run_clm.py",
+        "code": "#!/usr/bin/env python\n# Copyright 2020 The HuggingFace Inc. team. All rights reserved.\n#\n# Licensed under the Apache License, Version 2.0 (the \"License\");\n# you may not use this file except in compliance with the License.\n# You may obtain a copy of the License at\n#\n#     http://www.apache.org/licenses/LICENSE-2.0\n#\n# Unless required by applicable law or agreed to in writing, software\n# distributed under the License is distributed on an \"AS IS\" BASIS,\n# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n# See the License for the specific language governing permissions and\n# limitations under the License.\n\n# /// script\n# dependencies = [\n#     \"transformers @ git+https://github.com/huggingface/transformers.git\",\n#     \"albumentations >= 1.4.16\",\n#     \"accelerate >= 0.12.0\",\n#     \"torch >= 1.3\",\n#     \"datasets >= 2.14.0\",\n#     \"sentencepiece != 0.1.92\",\n#     \"protobuf\",\n#     \"evaluate\",\n#     \"scikit-learn\",\n# ]\n# ///\n\n\"\"\"\nFine-tuning the library models for causal language modeling (GPT, GPT-2, CTRL, ...) on a text file or a dataset.\n\nHere is the full list of checkpoints on the hub that can be fine-tuned by this script:\nhttps://huggingface.co/models?filter=text-generation\n\"\"\"\n# You can also adapt this script on your own causal language modeling task. Pointers for this are left as comments.\n\nimport logging\nimport math\nimport os\nimport sys\nfrom dataclasses import dataclass, field\nfrom itertools import chain\n\nimport datasets\nimport evaluate\nimport torch\nfrom datasets import IterableDataset, IterableDatasetDict, load_dataset\n\nimport transformers\nfrom transformers import (\n    CONFIG_MAPPING,\n    MODEL_FOR_CAUSAL_LM_MAPPING,\n    AutoConfig,\n    AutoModelForCausalLM,\n    AutoTokenizer,\n    HfArgumentParser,\n    Trainer,\n    TrainingArguments,\n    default_data_collator,\n    is_torch_xla_available,\n    set_seed,\n)\nfrom transformers.testing_utils import CaptureLogger\nfrom transformers.utils import check_min_version\nfrom transformers.utils.versions import require_version\n\n\n# Will error if the minimal version of Transformers is not installed. Remove at your own risks.\ncheck_min_version(\"4.57.0.dev0\")\n\nrequire_version(\"datasets>=2.14.0\", \"To fix: pip install -r examples/pytorch/language-modeling/requirements.txt\")\n\nlogger = logging.getLogger(__name__)\n\n\nMODEL_CONFIG_CLASSES = list(MODEL_FOR_CAUSAL_LM_MAPPING.keys())\nMODEL_TYPES = tuple(conf.model_type for conf in MODEL_CONFIG_CLASSES)\n\n\n@dataclass\nclass ModelArguments:\n    \"\"\"\n    Arguments pertaining to which model/config/tokenizer we are going to fine-tune, or train from scratch.\n    \"\"\"\n\n    model_name_or_path: str | None = field(\n        default=None,\n        metadata={\n            \"help\": (\n                \"The model checkpoint for weights initialization. Don't set if you want to train a model from scratch.\"\n            )\n        },\n    )\n    model_type: str | None = field(\n        default=None,\n        metadata={\"help\": \"If training from scratch, pass a model type from the list: \" + \", \".join(MODEL_TYPES)},\n    )\n    config_overrides: str | None = field(\n        default=None,\n        metadata={\n            \"help\": (\n                \"Override some existing default config settings when a model is trained from scratch. Example: \"\n                \"n_embd=10,resid_pdrop=0.2,scale_attn_weights=false,summary_type=cls_index\"\n            )\n        },\n    )\n    config_name: str | None = field(\n        default=None, metadata={\"help\": \"Pretrained config name or path if not the sa"
+      }
+    ]
+  },
+  "pytorch_examples": [
+    {
+      "name": "basic_training",
+      "source": "https://raw.githubusercontent.com/pytorch/examples/main/mnist/main.py",
+      "code": "import argparse\nimport torch\nimport torch.nn as nn\nimport torch.nn.functional as F\nimport torch.optim as optim\nfrom torchvision import datasets, transforms\nfrom torch.optim.lr_scheduler import StepLR\n\n\nclass Net(nn.Module):\n    def __init__(self):\n        super(Net, self).__init__()\n        self.conv1 = nn.Conv2d(1, 32, 3, 1)\n        self.conv2 = nn.Conv2d(32, 64, 3, 1)\n        self.dropout1 = nn.Dropout(0.25)\n        self.dropout2 = nn.Dropout(0.5)\n        self.fc1 = nn.Linear(9216, 128)\n        self.fc2 = nn.Linear(128, 10)\n\n    def forward(self, x):\n        x = self.conv1(x)\n        x = F.relu(x)\n        x = self.conv2(x)\n        x = F.relu(x)\n        x = F.max_pool2d(x, 2)\n        x = self.dropout1(x)\n        x = torch.flatten(x, 1)\n        x = self.fc1(x)\n        x = F.relu(x)\n        x = self.dropout2(x)\n        x = self.fc2(x)\n        output = F.log_softmax(x, dim=1)\n        return output\n\n\ndef train(args, model, device, train_loader, optimizer, epoch):\n    model.train()\n    for batch_idx, (data, target) in enumerate(train_loader):\n        data, target = data.to(device), target.to(device)\n        optimizer.zero_grad()\n        output = model(data)\n        loss = F.nll_loss(output, target)\n        loss.backward()\n        optimizer.step()\n        if batch_idx % args.log_interval == 0:\n            print('Train Epoch: {} [{}/{} ({:.0f}%)]\\tLoss: {:.6f}'.format(\n                epoch, batch_idx * len(data), len(train_loader.dataset),\n                100. * batch_idx / len(tr"
+    },
+    {
+      "name": "imagenet",
+      "source": "https://raw.githubusercontent.com/pytorch/examples/main/imagenet/main.py",
+      "code": "import argparse\nimport os\nimport random\nimport shutil\nimport time\nimport warnings\nfrom enum import Enum\n\nimport torch\nimport torch.backends.cudnn as cudnn\nimport torch.distributed as dist\nimport torch.multiprocessing as mp\nimport torch.nn as nn\nimport torch.nn.parallel\nimport torch.optim\nimport torch.utils.data\nimport torch.utils.data.distributed\nimport torchvision.datasets as datasets\nimport torchvision.models as models\nimport torchvision.transforms as transforms\nfrom torch.optim.lr_scheduler import StepLR\nfrom torch.utils.data import Subset\n\nmodel_names = sorted(name for name in models.__dict__\n    if name.islower() and not name.startswith(\"__\")\n    and callable(models.__dict__[name]))\n\nparser = argparse.ArgumentParser(description='PyTorch ImageNet Training')\nparser.add_argument('data', metavar='DIR', nargs='?', default='imagenet',\n                    help='path to dataset (default: imagenet)')\nparser.add_argument('-a', '--arch', metavar='ARCH', default='resnet18',\n                    choices=model_names,\n                    help='model architecture: ' +\n                        ' | '.join(model_names) +\n                        ' (default: resnet18)')\nparser.add_argument('-j', '--workers', default=4, type=int, metavar='N',\n                    help='number of data loading workers (default: 4)')\nparser.add_argument('--epochs', default=90, type=int, metavar='N',\n                    help='number of total epochs to run')\nparser.add_argument('--start-epoch', default=0, type=int, m"
+    }
+  ]
+}
